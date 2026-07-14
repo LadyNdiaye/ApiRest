@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://<host_cloud>:5432/isepat_cloud
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect

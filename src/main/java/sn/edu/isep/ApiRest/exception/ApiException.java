@@ -1,0 +1,16 @@
+package sn.edu.isep.ApiRest.exception;
+
+import lombok.Getter;
+
+@Getter
+public class ApiException extends RuntimeException {
+
+    private final int httpStatus;
+    private final String errorCode;
+
+    public ApiException(int httpStatus, String errorCode, String message) {
+        super(message);
+        this.httpStatus = httpStatus;
+        this.errorCode = errorCode;
+    }
+}
